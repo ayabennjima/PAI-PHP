@@ -1,0 +1,202 @@
+/* -------------------- GLOBAL -------------------- */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body{
+    background: linear-gradient(135deg, #dbe7ff, #fff0f5);
+    min-height: 100vh;
+    padding-bottom: 80px;
+}
+
+/* -------------------- NAVBAR -------------------- */
+nav{
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    background: rgba(255,255,255,0.55);
+    backdrop-filter: blur(10px); /* Flou de l’arrière-plan */
+    -webkit-backdrop-filter: blur(10px);
+    padding: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 0;
+    z-index: 999;
+    border-bottom: 2px solid #ffffff80;
+}
+
+nav a{
+    text-decoration: none;
+    color: #333;
+    font-weight: 600;
+    padding: 8px 14px;
+    transition: 0.3s;
+    border-radius: 10px;
+}
+
+nav a:hover{
+    background: #6a95ff;
+    color: #fff;
+}
+
+/* -------------------- TITRES -------------------- */
+h1, h2{
+    text-align: center;
+    margin: 25px 0;
+    color: #444;
+}
+
+/* -------------------- FORMULAIRES -------------------- */
+form{
+    width: 80%;
+    margin: 20px auto;
+    background: rgba(255, 255, 255, 0.65);
+    padding: 20px;
+    border-radius: 20px;
+   backdrop-filter: blur(12px); /* Flou de l’arrière-plan */
+    -webkit-backdrop-filter: blur(12px);
+    box-shadow: 0px 4px 20px rgba(0,0,0,0.15);
+}
+
+form input, form select{
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 12px;
+    border: 2px solid #eee;
+    transition: 0.3s;
+}
+
+form input:focus, form select:focus{
+    border-color: #6a95ff;
+    outline: none;
+}
+
+/* -------------------- BOUTONS -------------------- */
+button, .btn{
+    display: inline-block;
+    padding: 12px 20px;
+    background: #6a95ff;
+    color: #fff;
+    border: none;
+    border-radius: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-weight: bold;
+    margin: 5px;
+}
+
+button:hover, .btn:hover{
+    background: #3b6eff;
+    transform: translateY(-2px);
+}
+
+/* -------------------- TABLEAUX -------------------- */
+table{
+    width: 90%;
+    margin: 25px auto;
+    border-collapse: collapse;
+    background: rgba(255,255,255,0.7);
+    backdrop-filter: blur(10px); /* Flou de l’arrière-plan */
+    -webkit-backdrop-filter: blur(10px);
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+}
+
+th{
+    background: #6a95ff;
+    color: #fff;
+    padding: 14px;
+}
+
+td{
+    padding: 12px;
+    border-bottom: 1px solid #eee;
+}
+
+tr:hover{
+    background: #f0f5ff;
+}
+
+/* -------------------- FOOTER -------------------- */
+footer{
+    background: rgba(255,255,255,0.5);
+   backdrop-filter: blur(10px); /* Flou de l’arrière-plan */
+    -webkit-backdrop-filter: blur(10px);
+    text-align: center;
+    padding: 20px 10px;
+    margin-top: 40px;
+    border-top: 2px solid #ffffff80;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+}
+
+footer h2{
+    margin-bottom: 10px;
+    color: #333;
+    font-size: 22px;
+}
+
+footer p{
+    color: #555;
+}
+
+/* -------------------- PAGE D’ACCUEIL -------------------- */
+.home{
+    text-align: center;
+    margin-top: 40px;
+}
+
+.home .btn{
+    margin: 10px;
+    padding: 14px 22px;
+    font-size: 16px;
+
+}
+.home .hero{
+    background: url('/pai/assets/img/pai.jpg') no-repeat center center/cover;
+    padding: 80px 20px;
+    border-radius: 20px;
+    text-align: center;
+    color: #fff;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Overlay pour flou et lisibilité */
+.home .hero::before{
+    content: "";
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: rgba(0,0,0,0.35); /* foncé léger pour faire ressortir le texte */
+     backdrop-filter: blur(4px); /* Flou de l’arrière-plan */
+    -webkit-backdrop-filter: blur(4px);
+}
+
+.home .hero h1,
+.home .hero p,
+.home .hero .btn{
+    position: relative; /* pour être au-dessus de l’overlay */
+    z-index: 1;
+}
+
+/* Boutons */
+.home .hero .btn{
+    background: #6a95ff;
+    margin: 10px;
+    padding: 14px 22px;
+    font-size: 16px;
+    border-radius: 12px;
+    text-decoration: none;
+}
+
+.home .hero .btn:hover{
+    background: #3b6eff;
+    transform: translateY(-2px);
+}
+
